@@ -1,0 +1,22 @@
+{
+  "name": "credit-kpi-dashboard",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+ "scripts": {
+   "start:backend": "cd server_automation && npm i && npm run seed:excel && npm run build && npm start",
+   "start:frontend": "cd web_dashboard && npm i && npm start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hakobyaan/credit-kpi-dashboard.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Hakobyaan/credit-kpi-dashboard/issues"
+  },
+  "homepage": "https://github.com/Hakobyaan/credit-kpi-dashboard#readme"
+}
