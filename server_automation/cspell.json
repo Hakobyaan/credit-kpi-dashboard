@@ -1,0 +1,28 @@
+{
+  "language": "en",
+  "words": [
+    "antd",
+    "Antd",
+    "callerfile",
+    "Cascader",
+    "Checkbox",
+    "DATEONLY",
+    "flushall",
+    "Includeable",
+    "layoutSpacings",
+    "phonepe",
+    "Popconfirm",
+    "Pressable",
+    "Sider",
+    "spacings",
+    "svgr",
+    "uuidv",
+    "verbpse"
+  ],
+  "ignoreRegExpList": [
+    "\"[\\s\\S]*?\"",
+    "'[\\s\\S]*?'",
+    "`[\\s\\S]*?`",
+    ">[^<]+<"
+  ]
+}

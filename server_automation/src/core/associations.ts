@@ -1,0 +1,9 @@
+import '../modules/branch/associations';
+import '../modules/borrower/associations';
+import '../modules/loan-type/associations';
+import '../modules/stage/associations';
+import '../modules/stage-kpi/associations';
+import '../modules/loan/associations';
+import '../modules/loan-stage/associations';
+import '../modules/analytic/associations';
+import '../modules/import/associations';
